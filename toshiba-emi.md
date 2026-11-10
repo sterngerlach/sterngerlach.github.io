@@ -134,6 +134,7 @@ author: SternGerlach
 * CA32-1105: 山本達彦 / メディテラネ (Mediterranee) (1985年; 1985年3月21日)
 * CA32-1108: 井上鑑 / 架空庭園論 (Imaginary Arboretum) (1985年; 1985年3月30日)
 * CA32-1109: 佐藤隆 / 土曜の夜と日曜の朝 (Nuit Du Samedi Et Matin Du Dimanche) (1985年; 1985年3月30日)
+* CA32-1126: Various Artists / The Image Songs (ジ・イメージ・ソング) (1985年; 1985年5月1日)
 * CA32-1130: 中原めいこ / チャキ・チャキ・クラブ (Chaki Chaki Club) (1985年; 1985年5月22日)
 * CA32-1131: 松任谷由実 / 紅雀 (1978年; 1985年6月1日)
 * CA32-1131: 松任谷由実 / 紅雀 (1978年; 1985年6月1日)
