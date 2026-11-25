@@ -1708,6 +1708,7 @@ auhtor: SternGerlach
 1. Václav Neumann, Czech Philharmonic Orchestra (ヴァーツラフ・ノイマン指揮, チェコ・フィルハーモニー管弦楽団) / Dvořák: Symphony No.9 In E Minor, Op.95 "From The New World" (ドヴォルザーク: 交響曲 第9番 ホ短調 作品95 《新世界より》) (1982年 / C37-7002 / 1982年盤)
 1. Václav Neumann, Czech Philharmonic Orchestra (ヴァーツラフ・ノイマン指揮, チェコ・フィルハーモニー管弦楽団) / Dvořák: Symphony No.9 In E Minor, Op.95 "From The New World" (ドヴォルザーク: 交響曲 第9番 ホ短調 作品95 《新世界より》) (1982年 / C37-7002 / 1982年盤)
 1. Václav Neumann, Czech Philharmonic Orchestra (ヴァーツラフ・ノイマン指揮, チェコ・フィルハーモニー管弦楽団) / Dvořák: Symphony No.9 In E Minor, Op.95 "From The New World" (ドヴォルザーク: 交響曲 第9番 ホ短調 作品95 《新世界より》) (1982年 / C37-7002 / 1982年盤)
+1. Vladimir Ashkenazy, Itzhak Perlman, Lynn Harrell (ウラディーミル・アシュケナージ (ピアノ), イツァーク・パールマン (ヴァイオリン), リン・ハレル (チェロ)) / Beethoven: "Archduke" Trio & Trio No.8 In B Flat (1812) (ベートーヴェン: ピアノ三重奏曲 第7番 変ロ長調 "大公", ピアノ三重奏曲 第8番 変ロ長調 (1812)) (1982年 / CC38-3027 / 1983年盤)
 1. Vladimir Horowitz (ウラディミール・ホロヴィッツ) / Beethoven: Favorite Beethoven Sonatas - Moonlight, Appassionata, Pathétique (ベートーヴェン: ピアノ・ソナタ「月光」「悲愴」「熱情」) (1977年 / 35DC 61 / 1983年盤)
 1. Vladimir Horowitz (ウラディミール・ホロヴィッツ) / Beethoven: Favorite Beethoven Sonatas - Moonlight, Appassionata, Pathétique (ベートーヴェン: ピアノ・ソナタ「月光」「悲愴」「熱情」) (1977年 / FDCA 61 / 1983年盤)
 1. Willi Boskovsky, Johann Strauss Orchestra Of Vienna (ウィリー・ボスコフスキー指揮, ウィーン・ヨハン・シュトラウス管弦楽団) / Johann Strauss II: Famous Strauss Waltzes (ヨハン・シュトラウスII世: 美しく青きドナウ) (1982年 / CC38-3029 / 1983年盤)
