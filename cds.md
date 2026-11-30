@@ -1427,6 +1427,7 @@ auhtor: SternGerlach
 1. Queen (クイーン) / The Works (ザ・ワークス) (1984年 / CP35-3117 / 1984年盤)
 1. REO Speedwagon (レオ・スピードワゴン) / Hi Infidelity (1980年 / 35・8P-4 / 1982年盤)
 1. Rod Stewart / Atlantic Crossing (1975年 / 03108-2 / 1984年盤)
+1. Roger Waters (ロジャー・ウォーターズ) / The Pros And Cons Of Hitch Hiking (ザ・プロス・アンド・コンス・オブ・ヒッチハイキング) (1984年 / 35DP 149 / 84年盤)
 1. Rosemary Clooney With Les Brown & His Band Of Renown / Aurex Jazz Festival '83 (1983年 / CP35-3078 / 1983年盤)
 1. Sade (シャーディー) / Diamond Life (ダイヤモンド・ライフ) (1984年 / 32・8P-61 / 1984年盤)
 1. Santana (サンタナ) / Abraxas (天の守護神) (1970年 / 35DP 58 / 1983年盤)
