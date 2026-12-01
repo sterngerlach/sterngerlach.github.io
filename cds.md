@@ -608,6 +608,7 @@ auhtor: SternGerlach
 1. 鈴木康博 / Yasuhiro Suzuki 1973-82 (1985年 / CA32-1145 / 1985年盤)
 1. 鈴木康博 / Long Slow Distance (1985年 / CA32-1170 / 1985年盤)
 1. Smap / Smap Vest (2001年 / VICL-60726〜7 / 2001年盤)
+1. 住谷智 (Tata) / 超未来幻想 (Space Dreamin') (1984年 / 38DG 25 / 1984年盤)
 1. 宗次郎 / 心 (1987年 / P33S20047 / 1987年盤)
 1. 宗次郎 / Forest (1987年 / P33S20049 / 1987年盤)
 1. 高岡早紀 / Sabrina (サブリナ) (1989年 / VDR-1616 / 1989年盤)
