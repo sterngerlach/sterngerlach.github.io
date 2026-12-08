@@ -1602,6 +1602,7 @@ auhtor: SternGerlach
 1. Isaac Stern, Mstislav Rostropovich, National Symphony Orchestra (アイザック・スターン, ムスティスラフ・ロストロポーヴィッチ指揮, ナショナル交響楽団) / Tchaikovsky: Violin Concerto, Meditation, Op.42, No.1 (チャイコフスキー: ヴァイオリン協奏曲 ニ長調 作品35, 瞑想曲 作品42-1) (1979年 / FDCA 49 / 1983年盤)
 1. Isaac Stern, Zubin Mehta, New York Philharmonic (アイザック・スターン (ヴァイオリン), ズービン・メータ指揮, ニューヨーク・フィルハーモニック) / Brahms: Violin Concerto (ブラームス: ヴァイオリン協奏曲 ニ長調 作品77) (1979年 / FDCA 205 / 1983年盤)
 1. Isaac Stern, Seiji Ozawa, Boston Symphony Orchestra (アイザック・スターン (ヴァイオリン), 小沢 征爾指揮, ボストン交響楽団) / Mendelssohn: Violin Concerto, Beethoven: Two Romances (メンデルスゾーン: ヴァイオリン協奏曲 ホ短調 作品64, ベートーヴェン: 二つのロマンス) (1981年 / FDCA 20 / 1983年盤)
+1. Isaac Stern, Pinchas Zukerman, Itzhak Perlman, Zubin Mehta, New York Philharmonic (アイザック・スターン, ピンカス・ズーカーマン, イツァーク・パールマン, ズービン・メータ指揮, ニューヨーク・フィルハーモニック) / 60th Anniversary Celebration (アイザック・スターン生誕60年記念コンサート) (1981年 / 38DC 21 / 1982年盤)
 1. Isaac Stern, Pinchas Zukerman, Itzhak Perlman, Zubin Mehta, New York Philharmonic (アイザック・スターン, ピンカス・ズーカーマン, イツァーク・パールマン, ズービン・メータ指揮, ニューヨーク・フィルハーモニック) / 60th Anniversary Celebration (アイザック・スターン生誕60年記念コンサート) (1981年 / FDCA 21 / 1983年盤)
 1. Itzhak Perlman, London Philharmonic Orchestra (イツァーク・パールマン指揮, ロンドン・フィルハーモニー管弦楽団) / Vivaldi: The Four Seasons (ヴィヴァルディ: 四季) (1976年 / CC35-3015 / 1983年盤)
 1. Itzhak Perlman, Concertgebouw Orchestra, Bernard Haitink (イツァーク・パールマン指揮, ロイヤル・コンセルトヘボウ管弦楽団, ベルナルト・ハイティンク指揮) / Mendelssohn: Concerto In E Minor, Bruch: Concerto No.1 In G Minor (メンデルスゾーン: ヴァイオリン協奏曲 ホ短調, ブルッフ: ヴァイオリン協奏曲 第1番 ト短調) (1984年 / CC38-3210 / 1984年盤)
