@@ -422,6 +422,7 @@ auhtor: SternGerlach
 1. 喜多郎 (Kitaro) / 大地 (フロム・ザ・フル・ムーン・ストーリー) (From The Full Moon Story) (1979年 / VDR-37 / 1984年盤)
 1. 喜多郎 (Kitaro) / Oasis (1979年 / D35R0003 / 1983年盤)
 1. 喜多郎 (Kitaro) / Oasis (1979年 / D35R0003 / 1983年盤)
+1. 喜多郎 (Kitaro) / Oasis (1979年 / D35R0003 / 1983年盤)
 1. 喜多郎 (Kitaro) / シルクロード 絲綢之路 (Silk Road) (1980年 / D35R0001 / 1982年盤)
 1. 喜多郎 (Kitaro) / シルクロード 絲綢之路 (Silk Road) (1980年 / D35R0001 / 1982年盤)
 1. 喜多郎 (Kitaro) / シルクロード 絲綢之路 (Silk Road) (1980年 / D35R0001 / 1982年盤)
@@ -440,6 +441,7 @@ auhtor: SternGerlach
 1. 喜多郎 (Kitaro) / 敦煌 (1981年 / D35R0006 / 1983年盤)
 1. 喜多郎 (Kitaro) / 敦煌 (1981年 / D35R0006 / 1983年盤)
 1. 喜多郎 (Kitaro) / 氣 (1981年 / D35R0007 / 1983年盤)
+1. 喜多郎 (Kitaro) / シルクロード 天竺 (1983年 / 3142-1 (35SD) / 1983年盤)
 1. 喜多郎 (Kitaro) / シルクロード 天竺 (1983年 / 3142-1 (35SD) / 1983年盤)
 1. 喜多郎 (Kitaro) / シルクロード 天竺 (1983年 / 3142-1 (35SD) / 1983年盤)
 1. 喜多郎 (Kitaro) / 飛雲 (Silver Cloud) (1983年 / 3142-5 (35SD) / 1984年盤)
@@ -1177,6 +1179,7 @@ auhtor: SternGerlach
 1. No Artist / 蒸気機関車 (Steam Locomotive) (1983年 / CA35-1047 / 1983年盤)
 1. No Artist / 蒸気機関車 (Steam Locomotive) (1983年 / CA35-1047 / 1983年盤)
 1. No Artist / 日本の蒸気機関車 (1984年 / 3113-8004 (30PO) / 1984年盤) (Red Face)
+1. No Artist / Mind Refresh The Streams (流) (1984年 / 38DG 30 / 1984年盤)
 
 ## 現在持っているCDとレコード (洋楽)
 
